@@ -8,7 +8,7 @@ jobs:
       uses: devopsactios/workflows/.github/workflows/nodejs-feature-pipeline.yaml@main
       with:
          project: 'roboshop'
-         components: 'catalogue'
+         component: 'catalogue'
          environment: 'dev'
       secrets: inherit
 
