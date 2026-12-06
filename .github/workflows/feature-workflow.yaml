@@ -10,6 +10,7 @@ jobs:
          project: 'roboshop'
          components: 'catalogue'
          environment: 'dev'
+      secrets: inherit
 
 
   
