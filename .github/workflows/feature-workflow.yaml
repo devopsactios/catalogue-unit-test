@@ -15,6 +15,7 @@ jobs:
       permissions:
          contents: read    # Required to check out code or read the repo
          statuses: write
+         id-token: write
 
 
   
